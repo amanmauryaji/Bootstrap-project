@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Hospital Project | Bootstrap </title>
+    <link rel="stylesheet" href="./node_modules/bootstrap/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container bodcol bg-dark">
+        <div class="sticky-top row header mb-3">
+            <div class="com-sm-12">
+                <nav class="shadow-light navbar bg-dark border-bottom navbar-expand-lg border-body"
+                    data-bs-theme="dark">
+                    <div class="container-fluid">
+                        <a class="navbar-brand px-4" href="#">
+                            <img src="images/logo.png" class="navbar-brand-logo" alt="Logo" width="34" height="30"
+                                class="d-inline-block align-text-top"> Hospital </a>
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                            aria-expanded="false" aria-label="Toggle navigation">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                                <li class="nav-item">
+                                    <a class="nav-link active px-4 py-1" aria-current="page" href="#"> Home </a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link px-4 py-1" aria-current="page" href="#"> Services </a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link px-4 py-1" aria-current="page" href="#"> Contect us </a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link px-4 py-1" aria-current="page" href="#"> About us </a>
+                                </li>
+
+                            </ul>
+                            <form class="d-flex" role="search">
+                                <button type="button" class="btn btn-signup">signup</button>&nbsp; &nbsp;
+                                <button type="button" class="btn btn-login">Login</button>
+                            </form>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+        </div>
+        <!-- carousel-inne start -->
+        <div class="row mt-3">
+            <div class="com-sm-12">
+                <div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-inner w-100">
+                        <div class="carousel-item active" data-bs-interval="2000">
+                            <img src="images/image1.png" class="d-block rounded img-fluid w-100 slide-image" alt="...">
+                            <div class="carousel-caption d-none d-md-block">
+                                <h5 class="text-warning">Second slide label</h5>
+                                <p class="text-warning">Some representative placeholder content for the second slide.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <img src="images/image2.png" class="d-block rounded img-fluid w-100 slide-image" alt="...">
+                            <div class="carousel-caption d-none d-md-block">
+                                <h5 class="text-warning">Second slide label</h5>
+                                <p class="text-warning">Some representative placeholder content for the second slide.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="carousel-item" data-bs-interval="2000">
+
+                            <img src="images/image3.png" class="d-block rounded img-fluid w-100 slide-image" alt="...">
+                            <div class="carousel-caption d-none d-md-block">
+                                <h5 class="text-warning">Second slide label</h5>
+                                <p class="text-warning">Some representative placeholder content for the second slide.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleInterval"
+                        data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleInterval"
+                        data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="com-sm-12 my-3 services-head">
+                <h4 class="text-light">
+                    Services
+                    <hr>
+                </h4>
+            </div>
+        </div>
+        <!-- services section start -->
+        <div class="row ">
+            <div class="col-md-3 services">
+                <div class="card border-2 border-light bg-dark text-light text-center h-100">
+                    <div class="card-body">
+                        <img src="images/opd.png" class="img-fluid mb-3" width="200" alt="OPD">
+                        <h5 class="card-title">OPD</h5>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3 services">
+                <div class="card border-2 border-light bg-dark text-light text-center h-100">
+                    <div class="card-body">
+                        <img src="images/blood.png" class="img-fluid mb-3" width="200" alt="Blood Donation">
+                        <h5 class="card-title">Blood Donation</h5>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3 services">
+                <div class="card border-2 border-light bg-dark text-light text-center h-100">
+                    <div class="card-body">
+                        <img src="images/pharmacy.png" class="img-fluid mb-3" width="200" alt="Pharmacy">
+                        <h5 class="card-title">Pharmacy</h5>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3 services">
+                <div class="card border-2 border-light bg-dark text-light text-center h-100">
+                    <div class="card-body">
+                        <img src="images/opd.png" class="img-fluid mb-3" width="200" alt="OPD">
+                        <h5 class="card-title">Card Title</h5>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <!-- Services Section End -->
+
+        <!-- about services start -->
+        <div class="row">
+            <div class="com-sm-12 my-3 services-head">
+                <h4 class="text-light">
+                    About us
+                    <hr>
+                </h4>
+            </div>
+        </div>
+        <div class="row about">
+            <div class="col-md-4 about-col">
+                <div class="dir-image-outer">
+                    <img src="images/doctor.png" class="img-fluid director-image" alt="Doctor">
+                </div>
+            </div>
+            <div class="text-light col-md-4 about-col-2">
+                <h5>From Executive Director's Desk</h5>
+                <h3 class="dir-name">Prof. (Brig.) Dr. Raju Agarwal</h3>
+                <p>AIIMS Patna is an institution of national importance, dedicated to delivering high-quality
+                    healthcare, advancing medical education, and conducting cutting-edge research for the service of the
+                    nation.</p>
+                <p>In alignment with the visionary ideals of the Hon’ble Prime Minister of India, AIIMS Patna is fully
+                    committed to contributing towards the creation of a Swasth Bharat, Samarth Bharat — a healthy and
+                    empowered India. We recognize that good health is the foundation of national strength, and every
+                    citizen must have access to affordable, equitable, and compassionate healthcare.
+                </p>
+            </div>
+            <div class="col-md-4">
+                <img src="images/aiims-swasthay-hindi.jpg" alt="aiims-swasthay-hindi"
+                    class="img-fluid aiims-swasthay-hindi">
+            </div>
+        </div>
+        <!-- about services start -->
+        <div class="row">
+            <div class="com-sm-12 my-3 services-head">
+                <h4 class="text-light">
+                    Our Services
+                    <hr>
+                </h4>
+            </div>
+        </div>
+        <div class="row p-4 pb-1 counter bg-light text-dark">
+            <div class="col-md-3 mb-3">
+                <div class="counter-count">
+                    4157034 <br>
+                    Total OPD Footfall
+                </div>
+            </div>
+            <div class="col-md-3 mb-3">
+                <div class="counter-count">
+                    4157034 <br>
+                    Total OPD Footfall
+                </div>
+            </div>
+            <div class="col-md-3 mb-3">
+                <div class="counter-count">
+                    4157034 <br>
+                    Total OPD Footfall
+                </div>
+            </div>
+            <div class="col-md-3 mb-3">
+                <div class="counter-count">
+                    4157034 <br>
+                    Total OPD Footfall
+                </div>
+            </div>
+        </div>
+        <div class="container gallery my-3">
+            <div class="row">
+                <div class="com-sm-12 my-3 services-head">
+                    <h4 class="text-light">
+                        Gallery
+                        <hr>
+                    </h4>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-3">
+                    <div class="card">
+                        <img src="https://aiimspatna.edu.in/img/gallery/ayushman_diwas_23_09_2019/DSC_0124.JPG"
+                            class="card-img-top" alt="g1">
+                        <div class="card-body">
+                            <h5 class="gallery-title card-title text-center">Card title</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card">
+                        <img src="https://api.aiimspatna.edu.in/img/gallery/2025/opening_of_kendriya_bhandar_outlet/1.jpg"
+                            class="card-img-top" alt="g1">
+                        <div class="card-body">
+                            <h5 class="gallery-title card-title text-center">Card title</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card" style="width: 18rem;">
+                        <img src="https://api.aiimspatna.edu.in/img/gallery/2025/republic_day_2025/107.jpg"
+                            class="card-img-top" alt="g1">
+                        <div class="card-body">
+                            <h5 class="gallery-title card-title text-center">Card title</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card" style="width: 18rem;">
+                        <img src="https://aiimspatna.edu.in/img/gallery/ayushman_diwas_23_09_2019/DSC_0124.JPG"
+                            class="card-img-top" alt="g1">
+                        <div class="card-body">
+                            <h5 class="gallery-title card-title text-center">Card title</h5>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+    </div>
+
+    <script src="./node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
