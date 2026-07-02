@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Project | Login</title>
+
+    <link rel="stylesheet" href="./node_modules/bootstrap/dist/css/bootstrap.min.css">
+
+    <style>
+        html,
+        body {
+            overflow-x: hidden;
+            background: #212529;
+            color: #fff;
+        }
+
+        /* Navbar */
+        .navbar .nav-link {
+            position: relative;
+        }
+
+        .navbar .nav-link::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 0;
+            height: 2px;
+            background: lightgreen;
+            transition: .3s;
+        }
+
+        .navbar .nav-link:hover::after {
+            width: 100%;
+        }
+
+        /* Form */
+
+        .form-control {
+            background: #212529;
+            color: #fff;
+            border: 1px solid #495057;
+            height: 50px;
+        }
+
+        .form-control::placeholder {
+            color: #adb5bd;
+        }
+
+        .form-control:focus {
+            background: #212529;
+            color: #fff;
+            border-color: #0d6efd;
+            box-shadow: 0 0 0 .2rem rgba(13, 110, 253, .25);
+        }
+
+        .card {
+            border-radius: 15px;
+        }
+
+        .card-header {
+            background: transparent;
+        }
+
+        .btn {
+            border-radius: 10px;
+            font-weight: 600;
+        }
+
+        @media (max-width:768px) {
+            .navbar .nav-link:hover::after {
+                width: 20%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark border-bottom sticky-top">
+        <div class="container">
+
+            <a class="navbar-brand" href="#">
+                <img src="images/logo.png" width="34" height="30" alt="">
+                Hospital
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link px-4 py-1" aria-current="page" href="index.html"> Home </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link px-4 py-1" aria-current="page" href="services.html"> Services </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link px-4 py-1" aria-current="page" href="news.html"> News </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link px-4 py-1" aria-current="page" href="gallery.html"> Gallery </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link px-4 py-1" aria-current="page" href="hospital.html"> hospital </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link px-4 py-1" aria-current="page" href="contact.html"> Contect us </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link px-4 py-1  active" aria-current="page" href="about.html"> About us </a>
+                    </li>
+
+                </ul>
+
+                <div class="d-flex">
+                    <a href="signup.html" class="btn btn-outline-success me-2">
+                        Signup
+                    </a>
+
+                    <a href="login.html" class="btn btn-success">
+                        Login
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- Login Form -->
+    <section class="py-5">
+        <div class="container">
+
+            <div class="row justify-content-center">
+
+                <div class="col-md-6 col-lg-5">
+
+                    <div class="card bg-dark text-light border-secondary shadow-lg">
+
+                        <div class="card-header border-secondary text-center">
+                            <h3 class="mb-0">Login Form</h3>
+                        </div>
+
+                        <div class="card-body">
+
+                            <form>
+
+                                <div class="mb-3">
+                                    <label class="form-label">
+                                        Email Address
+                                    </label>
+
+                                    <input type="email" class="form-control" placeholder="Enter Your Email Address">
+                                </div>
+
+                                <div class="mb-4">
+                                    <label class="form-label">
+                                        Password
+                                    </label>
+
+                                    <input type="password" class="form-control" placeholder="Enter Your Password">
+                                </div>
+
+                                <div class="d-grid">
+                                    <button class="btn btn-primary btn-lg">
+                                        Login Now
+                                    </button>
+                                </div>
+
+                            </form>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <script src="./node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

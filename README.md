@@ -10,7 +10,7 @@
 
 .row
 .col
-.col-1 ... col-12
+.col-1 - col-12
 
 .col-sm-*
 .col-md-*

@@ -7,48 +7,134 @@
     <title> Hospital Project | Bootstrap </title>
     <link rel="stylesheet" href="./node_modules/bootstrap/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="style.css">
+    <style>
+        html,
+        body {
+            overflow-x: hidden;
+            background: #212529;
+            color: #fff;
+        }
+
+        /* Navbar */
+        .navbar .nav-link {
+            position: relative;
+        }
+
+        .navbar .nav-link::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 0;
+            height: 2px;
+            background: lightgreen;
+            transition: .3s;
+        }
+
+        .navbar .nav-link:hover::after {
+            width: 100%;
+        }
+
+        /* Form */
+
+        .form-control {
+            background: #212529;
+            color: #fff;
+            border: 1px solid #495057;
+            height: 50px;
+        }
+
+        .form-control::placeholder {
+            color: #adb5bd;
+        }
+
+        .form-control:focus {
+            background: #212529;
+            color: #fff;
+            border-color: #0d6efd;
+            box-shadow: 0 0 0 .2rem rgba(13, 110, 253, .25);
+        }
+
+        .card {
+            border-radius: 15px;
+        }
+
+        .card-header {
+            background: transparent;
+        }
+
+        .btn {
+            border-radius: 10px;
+            font-weight: 600;
+        }
+
+        @media (max-width:768px) {
+            .navbar .nav-link:hover::after {
+                width: 20%;
+            }
+        }
+    </style>
 </head>
 
 <body>
-    <div class="container bodcol bg-dark">
-        <div class="sticky-top row header mb-3">
-            <div class="com-sm-12">
-                <nav class="shadow-light navbar bg-dark border-bottom navbar-expand-lg border-body"
-                    data-bs-theme="dark">
-                    <div class="container-fluid">
-                        <a class="navbar-brand px-4" href="#">
-                            <img src="images/logo.png" class="navbar-brand-logo" alt="Logo" width="34" height="30"
-                                class="d-inline-block align-text-top"> Hospital </a>
-                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                            data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
-                            aria-expanded="false" aria-label="Toggle navigation">
-                            <span class="navbar-toggler-icon"></span>
-                        </button>
-                        <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-                                <li class="nav-item">
-                                    <a class="nav-link active px-4 py-1" aria-current="page" href="#"> Home </a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link px-4 py-1" aria-current="page" href="#"> Services </a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link px-4 py-1" aria-current="page" href="#"> Contect us </a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link px-4 py-1" aria-current="page" href="#"> About us </a>
-                                </li>
 
-                            </ul>
-                            <form class="d-flex" role="search">
-                                <button type="button" class="btn btn-signup">signup</button>&nbsp; &nbsp;
-                                <button type="button" class="btn btn-login">Login</button>
-                            </form>
-                        </div>
-                    </div>
-                </nav>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark border-bottom sticky-top">
+        <div class="container">
+
+            <a class="navbar-brand" href="#">
+                <img src="images/logo.png" width="34" height="30" alt="">
+                Hospital
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active px-4 py-1" aria-current="page" href="index.html"> Home </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link px-4 py-1" aria-current="page" href="services.html"> Services </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link px-4 py-1" aria-current="page" href="news.html"> News </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link px-4 py-1" aria-current="page" href="gallery.html"> Gallery </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link px-4 py-1" aria-current="page" href="hospital.html"> hospital </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link px-4 py-1" aria-current="page" href="contact.html"> Contect us </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link px-4 py-1" aria-current="page" href="about.html"> About us </a>
+                    </li>
+
+                </ul>
+
+                <div class="d-flex">
+                    <a href="signup.html" class="btn btn-outline-success me-2">
+                        Signup
+                    </a>
+
+                    <a href="login.html" class="btn btn-success">
+                        Login
+                    </a>
+                </div>
+
             </div>
+
         </div>
+    </nav>
+    <div class="container bodcol bg-dark">
         <!-- carousel-inne start -->
         <div class="row mt-3">
             <div class="com-sm-12">
@@ -221,8 +307,7 @@
             <div class="row">
                 <div class="col-md-3">
                     <div class="card">
-                        <img src="https://aiimspatna.edu.in/img/gallery/ayushman_diwas_23_09_2019/DSC_0124.JPG"
-                            class="card-img-top" alt="g1">
+                        <img src="./images/Gallery1.png" class="card-img-top" alt="g1">
                         <div class="card-body">
                             <h5 class="gallery-title card-title text-center">Card title</h5>
                         </div>
@@ -230,26 +315,23 @@
                 </div>
                 <div class="col-md-3">
                     <div class="card">
-                        <img src="https://api.aiimspatna.edu.in/img/gallery/2025/opening_of_kendriya_bhandar_outlet/1.jpg"
-                            class="card-img-top" alt="g1">
+                        <img src="./images/Gallery2.png" class="card-img-top" alt="g1">
                         <div class="card-body">
                             <h5 class="gallery-title card-title text-center">Card title</h5>
                         </div>
                     </div>
                 </div>
                 <div class="col-md-3">
-                    <div class="card" style="width: 18rem;">
-                        <img src="https://api.aiimspatna.edu.in/img/gallery/2025/republic_day_2025/107.jpg"
-                            class="card-img-top" alt="g1">
+                    <div class="card">
+                        <img src="./images/Gallery3.png" class="card-img-top" alt="g1">
                         <div class="card-body">
                             <h5 class="gallery-title card-title text-center">Card title</h5>
                         </div>
                     </div>
                 </div>
                 <div class="col-md-3">
-                    <div class="card" style="width: 18rem;">
-                        <img src="https://aiimspatna.edu.in/img/gallery/ayushman_diwas_23_09_2019/DSC_0124.JPG"
-                            class="card-img-top" alt="g1">
+                    <div class="card">
+                        <img src="./images/Gallery1.png" class="card-img-top" alt="g1">
                         <div class="card-body">
                             <h5 class="gallery-title card-title text-center">Card title</h5>
                         </div>
@@ -257,7 +339,108 @@
                 </div>
             </div>
         </div>
+        <!-- registered with us start-->
+        <div class="row registered">
+            <div class="col-md-12">
+                <div class="row">
+                    <div class="col-md-2 registered-card p-2 m-2 mx-3">
+                        <img src="https://aiimspatna.edu.in/img/government/aiimspatna_pmssy.avif" class="img-fluid"
+                            alt="">
+                    </div>
+                    <div class="col-md-2 registered-card p-2 m-2 mx-3">
+                        <img src="https://aiimspatna.edu.in/img/government/aiimspatna_pmssy.avif" class="img-fluid"
+                            alt="">
+                    </div>
+                    <div class="col-md-2 registered-card p-2 m-2 mx-3">
+                        <img src="https://aiimspatna.edu.in/img/government/aiimspatna_pmssy.avif" class="img-fluid"
+                            alt="">
+                    </div>
+                    <div class="col-md-2 registered-card p-2 m-2 mx-3">
+                        <img src="https://aiimspatna.edu.in/img/government/aiimspatna_pmssy.avif" class="img-fluid"
+                            alt="">
+                    </div>
+                    <div class="col-md-2 registered-card p-2 m-2 mx-3">
+                        <img src="https://aiimspatna.edu.in/img/government/aiimspatna_pmssy.avif" class="img-fluid"
+                            alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- registered with us end-->
+        <!-- model start  -->
+        <!-- Button trigger modal -->
+        <button type="button" class="btn btn-primary enquire-btn" data-bs-toggle="modal" data-bs-target="#exampleModal">
+            Enquire Now
+        </button>
 
+        <!-- Modal -->
+<div class="modal fade enquire-now" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel"
+    aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content bg-dark text-light border-secondary">
+
+            <div class="modal-header border-secondary">
+                <h1 class="modal-title fs-5" id="exampleModalLabel">Enquire Form</h1>
+                <button type="button" class="btn-close btn-close-white"
+                    data-bs-dismiss="modal"
+                    aria-label="Close"></button>
+            </div>
+
+            <div class="modal-body">
+
+                <form class="enquire-form">
+
+                    <!-- Name -->
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold">Full Name</label>
+                        <input type="text"
+                            class="form-control bg-dark text-light border-secondary"
+                            placeholder="Enter your name">
+                    </div>
+
+                    <!-- Phone -->
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold">Phone Number</label>
+                        <input type="tel"
+                            class="form-control bg-dark text-light border-secondary"
+                            placeholder="Enter your phone number">
+                    </div>
+
+                    <!-- Department -->
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold">Select Department</label>
+                        <select class="form-select bg-dark text-light border-secondary">
+                            <option selected disabled>Select Department</option>
+                            <option>OPD</option>
+                            <option>Emergency</option>
+                            <option>Dental</option>
+                            <option>Cardiology</option>
+                        </select>
+                    </div>
+
+                    <!-- Message -->
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold">Message</label>
+                        <textarea class="form-control bg-dark text-light border-secondary"
+                            rows="4"
+                            placeholder="Write your message..."></textarea>
+                    </div>
+
+                    <!-- Button -->
+                    <div class="d-grid">
+                        <button type="submit" class="btn btn-primary btn-lg">
+                            Enquire Now
+                        </button>
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+    </div>
+</div>
+        <!-- model start  -->
 
     </div>
 
